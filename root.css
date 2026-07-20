@@ -1,0 +1,145 @@
+.topbar {
+    width: 100%;
+    height: 64px;
+    display: flex; /* gör att barnen kan ligga bredvid varandra */
+    justify-content: space-between; /* trycker första barnet längst vänster, sista längst höger */
+    align-items: center; /* centrerar allt i höjdled */
+    padding: 0 24px;
+    border-bottom: 2px solid #e5e7eb;
+    box-sizing: border-box; /* så padding inte gör den bredare än skärmen */
+
+}
+.left {
+  display: flex;
+  align-items: center;
+  gap: 50px; /* här är magin, allt du lägger i left får automatiskt 32px mellanrum */
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+
+
+.text {
+  text-align: center;
+  font-weight: 300; 
+ 
+  font-family: Inter, system-ui, sans-serif; /* samma som du har */
+  font-size: 48px; /* stor */
+  letter-spacing: -0.03em; /* bokstäverna lite tätare */
+  line-height: 1.1;
+  color: #204CFF; /* Otter-blå, inte svart */
+  -webkit-font-smoothing: antialiased;
+}
+
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 40px; /* ska vara 20px för mobil */
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.logo {
+    margin: 0;
+    text-align: right;
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #4015ff;
+
+}
+
+.Menu-button {
+    width: 25px;
+    height: 17px;
+    background: none;
+    border: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer; 
+    text-align: left;
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.Menu-button span {
+  display: block;
+  width: 100%;
+  height: 2.4px;
+  background: #111;
+  border-radius: 2px;
+
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+----------------------
+@media screen {
+    
+}
+
+.Rubrik{
+  font-family: 'General Sans', sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 0.95;
+  font-size: 56px;
+  max-width: 380px; 
+  margin: 0;
+}
+
+.hero{
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 80px;
+}
+
+.hero img{
+  width: 700px;
+  border-radius: 20px;
+}
+
+.hero button{
+  
+  border-radius: 16px;
+  margin-top: 15px;
+  font-weight: 600;
+  cursor: pointer;
+ 
+}
+
+.om {
+  padding: 17px 35px;
+  border: 2px, solid, #4015ff;
+  color: #4015ff;
+  background: #fefefe;
+  font-size: 15px;
+}
+
+.spela {
+  padding: 17px 20px;
+  background:#4015ff;
+  border: none;
+  color: #ffffff;
+  font-size: 15px;
+}
+
+.hero p{
+  text-align: center;
+  font-weight: 400; 
+  
+  font-size: 18px;
+  font-family: Inter, system-ui, bold, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.1;
+  
+  -webkit-font-smoothing: antialiased;
+
+  max-width: 520px; /* här bryts texten - sänk för tidigare bryt */
+  margin: 16px auto 0; /* auto = centrerad */
+  text-align: left;
+  line-height: 1.5; /* luft mellan raderna som på bild 2 */
+  font-weight: 400;
+  color: #242424;
+  margin-top: 20px;
+
+  max-width: 490px;
+}

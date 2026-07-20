@@ -5,9 +5,9 @@
     justify-content: space-between; /* trycker första barnet längst vänster, sista längst höger */
     align-items: center; /* centrerar allt i höjdled */
     padding: 0 24px;
-    border-bottom: 2px solid #e5e7eb;
+    border-bottom: 2px solid #4b5160;
     box-sizing: border-box; /* så padding inte gör den bredare än skärmen */
-
+  background-color: #222c45;
 }
 .left {
   display: flex;
@@ -16,17 +16,7 @@
   font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
-.text {
-  text-align: center;
-  font-weight: 300; 
-  color: #4c00e5;
-  font-family: Inter, system-ui, sans-serif; /* samma som du har */
-  font-size: 48px; /* stor */
-  letter-spacing: -0.03em; /* bokstäverna lite tätare */
-  line-height: 1.1;
-  color: #204CFF; /* Otter-blå, inte svart */
-  -webkit-font-smoothing: antialiased;
-}
+
 
 
 .right {
@@ -40,7 +30,7 @@
     margin: 0;
     text-align: right;
     font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    color: #4015ff;
+    color: #cbcbcb;
 
 }
 
@@ -65,12 +55,12 @@
   display: block;
   width: 100%;
   height: 2.4px;
-  background: #111;
+  background: #fefefe;
   border-radius: 2px;
 
   font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
---------------
+
 .om-oss {
   display: flex;
   align-items: center;
@@ -104,7 +94,7 @@
   gap: 10px; 
   margin: 40px auto;
   bottom: 1px; /* hur långt från botten */
-    margin-top: 15px;
+  margin-top: 15px;
 
 }
 
@@ -129,16 +119,42 @@
   color: #000;
 }
 
+.subtitle {
+  text-align: center;
+  font-weight: 450; 
+  
+  font-family: Inter, system-ui, sans-serif; /* samma som du har */;
+  font-size: 30px; /* stor */
+  letter-spacing: -0.03em; /* bokstäverna lite tätare */
+  line-height: 1.1;
+  color: #3d3c3c; 
+  -webkit-font-smoothing: antialiased;
+  margin-top: -5px; /* mellanrum */
+  
+}
 
+.subtext {
+  text-align: center;
+  font-weight: 450; 
+ padding-bottom: s0px;
+  font-family: Inter, system-ui, sans-serif; /* samma som du har */
+  font-size: 40px; /* stor */
+  letter-spacing: -0.03em; /* bokstäverna lite tätare */
+  line-height: 1.1;
+  color: #e8e8e8; 
+  -webkit-font-smoothing: antialiased;
+  margin-bottom: -20px; /* mellanrum */
+  margin-top: 50px;
+
+}
 
 .info {
+
   text-align: center;
   font-weight: 400; 
-  color: #4c00e5;
   font-size: 18px;
   font-family: Inter, system-ui, bold, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   line-height: 1.1;
-  color: #000000; /* Otter-blå, inte svart */
   -webkit-font-smoothing: antialiased;
 
   max-width: 520px; /* här bryts texten - sänk för tidigare bryt */
@@ -146,7 +162,8 @@
   text-align: center;
   line-height: 1.5; /* luft mellan raderna som på bild 2 */
   font-weight: 400;
-  color: #111;
+  color: rgb(171, 171, 171);
+  margin-top: -20px;
 }
 
 .under {
@@ -169,9 +186,9 @@
   width: 150px;
   height: 50px;
   background: #fefefe;
-  border: 2px solid #5476ff;
+  border: 2px solid #f2f2f2;
   border-radius: 10px;
-  color: #2e53e7;
+  color: #515460;
   font-size: 16px;
   font-weight: 500;
   text-align: center;
@@ -182,14 +199,10 @@
 
   transition: transform 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
   will-change: transform;
-
+margin-top: 30px;
   font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   font-weight: 700; /* gör den tjock */
   font-size: 16px
-  
-  
-  
-  
 }
 
 .spela:hover {
@@ -197,52 +210,57 @@
 }
 
 
----------------------
 
-.orb-wrap{
+
+.wave-wrap{
   display: flex;
   justify-content: center;
   margin-top: 30px;
-  text-align: center;
-}
-.orb{
-  margin: 0 auto; /* extra säkerhet - centrerar om flex inte funkar */
-  width: 200px;
-  height: 200px;
-  position: relative; /* superviktigt, annars rymmer färgerna */
-  
-}
-.orb::before{ /* det mjuka glowet utanför */
-  content:"";
-  position:absolute;
-  inset:-30px;
-  border-radius:50%;
-  background: radial-gradient(circle, #FF8AD4 0%, #8A5CFF 60%);
-  filter: blur(35px);
-  opacity:0.5;
-  z-index:-1;
-}
-.orb-inner{
-  width:100%;
-  height:100%;
-  border-radius:50%;
-  overflow:hidden; /* <-- DET HÄR var det som saknades, låser in färgerna */
-  position:relative;
-  background:#4c00e5;
-}
-.c{
-  position:absolute;
-  width:160px;
-  height:160px;
-  border-radius:50%;
-  filter:blur(35px);
-}
-.c1{ background:#8A3CFF; top:10%; left:10%; animation: m1 12s infinite alternate ease-in-out; }
-.c2{ background:#FF5AC8; top:20%; left:40%; animation: m2 15s infinite alternate ease-in-out; }
-.c3{ background:#FFC27A; top:45%; left:30%; animation: m3 13s infinite alternate ease-in-out; }
-.c4{ background:#7A3DFF; top:30%; left:5%; animation: m4 18s infinite alternate ease-in-out; }
+  padding: 60px 40px;
+  border-radius: 24px;
 
-@keyframes m1{ to{ transform: translate3d(30px,20px,0) scale(1.2); } }
-@keyframes m2{ to{ transform: translate3d(-20px,30px,0) scale(1.1); } }
-@keyframes m3{ to{ transform: translate3d(20px,-20px,0) scale(1.3); } }
-@keyframes m4{ to{ transform: translate3d(15px,15px,0) scale(1.15); } }
+  align-items: center; /* centrerar på höjden */
+  margin: 30px auto 0 auto;
+}
+.wave{
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 200px;
+
+  justify-content: center; /* centrerar pinnarna i vågen */
+  width: 100%;
+
+}
+.bar{
+  width: 4px;
+  min-width: 4px;
+  border-radius: 100px;
+}
+
+
+
+
+  html, body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #141a28; /* din blåa du ville ha */
+}
+
+body {
+  display: block; /* inte flex! */
+}
+
+
+  .cloud {
+    display: block;
+    margin: 18px auto;       /* centrerar horisontellt */
+    max-width: 280px;        /* behåll din önskade maxstorlek */
+    width: 80%;              /* blir responsiv på små skärmar */
+    height: auto;
+    animation: float 3s ease-in-out infinite;
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0px) scale(0.99); }
+    50% { transform: translateY(-12px) scale(1.01); }
+  }

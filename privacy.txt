@@ -1,0 +1,85 @@
+# **Säkerhet & Integritet**
+
+**Velum** är byggt för att skydda användarens integritet från första sekund.
+All bearbetning sker anonymt, all data rensas direkt efter sammanfattning, och ingen information används någonsin för att träna AI‑modellen.
+
+**Velum** är utvecklat för användare som hanterar känslig information — från vardagliga samtal till professionella möten — och är designat för att uppfylla höga europeiska krav på datasäkerhet.
+
+## **Byggt för säkerhet**
+
+Vi säkerställer att all information hanteras enligt strikta säkerhetsprinciper:
+
+- **AI‑modellen rensar all data direkt efter sammanfattning**
+- **Ingen information lagras eller tränas**
+- **Historik sparas endast lokalt på din enhet**
+- **Ingen data skickas till tredjeparts‑AI eller molnlagring**
+- **All bearbetning sker anonymt**
+
+**Velum** är skapat för att ge trygghet — inte samla data.
+
+# **Regelefterlevnad & Dataskydd**
+
+**Velum** är utformat för att följa europeiska integritetskrav och principer för säker databehandling.
+
+### **GDPR‑säker från grunden**
+
+All data behandlas anonymt och raderas direkt efter sammanfattning.
+Historik lagras endast lokalt på användarens enhet.
+
+### **Ingen AI‑träning på användardata**
+
+**Velum** tränar aldrig sina modeller på inspelningar, sammanfattningar eller text.
+Det du säger stannar hos dig.
+
+### **Ingen lagring av ljudinspelningar**
+
+Ljud bearbetas i realtid och raderas omedelbart efter transkribering.
+
+### **Designat för europeisk datasäkerhet**
+
+**Velum** följer principer för säker databehandling enligt europeiska riktlinjer och integritetskrav.
+
+# **Designat för datasäkerhet**
+
+### **All data stannar hos användaren**
+
+Sammanfattningar lagras endast lokalt på din enhet.
+Ingenting skickas till molnet eller externa servrar.
+
+### **Inga ljudinspelningar sparas**
+
+Ljud raderas direkt efter bearbetning.
+
+### **Ingen AI‑träning på användarens material**
+
+Modellen är statisk och påverkas aldrig av det du matar in.
+
+### **Full kontroll över din information**
+
+Du bestämmer vad som sparas, raderas eller exporteras.
+
+# **Varför detta är viktigt**
+
+**Velum** är byggt med en enkel princip:
+**Integritet först. Alltid.**
+
+I en tid där många appar skickar data till utländska AI‑modeller, lagrar användarinformation eller tränar sina system på privata samtal, erbjuder **Velum** ett tryggt alternativ där:
+
+- du äger din data
+- du kontrollerar din historik
+- inget lämnar din enhet
+- inget används för träning
+- inget lagras av AI‑modellen
+
+# **Trust Center**
+
+**Velum** är utvecklat enligt höga säkerhetsprinciper för att ge användare en trygg och regeluppfyllande AI‑baserad sammanfattningstjänst.
+
+### Vanliga frågor om datasäkerhet
+
+- **Hur hanteras min data?**
+- **Var lagras historiken?**
+- **Används min data för att träna AI?**
+- **Sparas ljudinspelningar?**
+- **Vem ansvarar för dataskyddet?**
+

@@ -15,7 +15,6 @@
 
             </div>
             <div class="right">
-                <h3 class="menu">Menu</h3>
             
             <button class="Menu-button">
                 <span></span>
@@ -29,26 +28,16 @@
             
 
         </header>
-
-        <h1 class="text">
-            Sammanfatta konversationer
-
-        </h1>
-        <br>
         
+       
+        
+            <h1 class="subtext">Hej, jag heter Velum daily</h1>
 
         
-<div class="orb-wrap">
-  <div class="orb">
-    <div class="orb-inner">
-      <div class="c c1"></div>
-      <div class="c c2"></div>
-      <div class="c c3"></div>
-      <div class="c c4"></div>
-    </div>
-  </div>
-</div>
-<br>
+<img src="happy.png" class="cloud" alt="Velum AI">
+
+
+            
 
 
 
@@ -57,15 +46,17 @@
             Spela in samtal, få sammanfattningar, sökbara anteckningar och nyckelcitat – allt lokalt med Velum AI.
     </span>
         </h1>
+        </div>
+        <br>
 
         <button class="spela">
             Spela in samtal
         </button>
         <br>
+        
 
 <div class="knappar">
-  <button class="om-oss">Om oss</button>
-  <button class="Kontakt">Kontakt</button>
+  <button class="om oss">Om oss</button>
   <button class="Integritetspolicy">Integritetspolicy</button>
   <button class="Villkor">Säkerhetsdetaljer</button>
 </div>
@@ -77,6 +68,36 @@
     </div>
 
 
+<script>
+//för ljudvågorna
+const wave = document.getElementById('wave');
+const COUNT = 50; //längd på ljudvågorna
+const bars = [];
 
+
+for(let i=0;i<COUNT;i++){
+  const b=document.createElement('div');
+  b.className='bar';
+  b.style.background='#3B82FF'; 
+  wave.appendChild(b);
+  bars.push(b);
+}
+
+let time=0;
+(function animate(){
+  time+=0.01; // hastighet för ljudvågorna
+  bars.forEach((bar,i)=>{
+    const x=i/COUNT;
+    let env=0;
+    env+=Math.exp(-((x-0.20)**2)/0.018)*0.9;
+    env+=Math.exp(-((x-0.50)**2)/0.012)*1.0;
+    env+=Math.exp(-((x-0.78)**2)/0.02)*0.75;
+    env*=Math.sin(Math.PI*x);
+    const w1=Math.sin(x*12+time*1.8)*0.25+0.75;
+    bar.style.height=(4+env*100*w1)+'px';
+  });
+  requestAnimationFrame(animate);
+})();
+</script>
 </body>
 </html>

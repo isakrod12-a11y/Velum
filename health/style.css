@@ -1,0 +1,270 @@
+.topbar {
+    width: 100%;
+    height: 64px;
+    display: flex; /* gör att barnen kan ligga bredvid varandra */
+    justify-content: space-between; /* trycker första barnet längst vänster, sista längst höger */
+    align-items: center; /* centrerar allt i höjdled */
+    padding: 0 24px;
+    border-bottom: 2px solid #5e0c0c;
+    box-sizing: border-box; /* så padding inte gör den bredare än skärmen */
+  background-color: #9e2d2d;
+}
+
+html, body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #a45353; /* din blåa du ville ha */
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 50px; /* här är magin, allt du lägger i left får automatiskt 32px mellanrum */
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+
+
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 40px; /* ska vara 20px för mobil */
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.logo {
+    margin: 0;
+    text-align: right;
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #fefefe;
+
+}
+
+.Menu-button {
+    width: 25px;
+    height: 17px;
+    background: none;
+    border: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer; 
+    text-align: left;
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+@media screen {
+    
+}
+.Menu-button span {
+  display: block;
+  width: 100%;
+  height: 2.4px;
+  background: #fefefe;
+  border-radius: 2px;
+
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.om-oss {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  margin: 40px auto;
+  width: 150px;
+  height: 50px;
+  background: #fefefe;
+  color: #000000;
+  font-size: 16px;
+  font-weight: 500;
+  text-align: center;
+  line-height: 50px; /* samma som height = texten i mitten på höjden */
+  cursor: pointer;
+
+  line-height: 1; 
+
+
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-weight: 300; /* gör den tjock */
+  font-size: 16px
+  
+}
+
+.knappar {
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px; 
+  margin: 40px auto;
+  bottom: 1px; /* hur långt från botten */
+  margin-top: 15px;
+
+}
+
+
+.knappar button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent; /* vill du ha vita lådor, byt till #fefefe */
+  color: #fffefe;
+  font-family: Inter, system-ui, sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  cursor: pointer;
+  padding: 8px 12px;
+  transition: transform 0.25s ease;
+  margin-top: -40px;
+}
+
+.knappar button:hover {
+  transform: scale(1.03);
+  color: #6b0101;
+}
+
+.subtitle {
+  text-align: center;
+  font-weight: 450; 
+  
+  font-family: Inter, system-ui, sans-serif; /* samma som du har */;
+  font-size: 30px; /* stor */
+  letter-spacing: -0.03em; /* bokstäverna lite tätare */
+  line-height: 1.1;
+  color: #3d3c3c; 
+  -webkit-font-smoothing: antialiased;
+  margin-top: -5px; /* mellanrum */
+  
+}
+
+.subtext {
+  text-align: center;
+  font-weight: 450; 
+ padding-bottom: s0px;
+  font-family: Inter, system-ui, sans-serif; /* samma som du har */
+  font-size: 40px; /* stor */
+  letter-spacing: -0.03em; /* bokstäverna lite tätare */
+  line-height: 1.1;
+  color: #fffefe; 
+  -webkit-font-smoothing: antialiased;
+  margin-bottom: -20px; /* mellanrum */
+  margin-top: 50px;
+
+}
+
+.info {
+
+  text-align: center;
+  font-weight: 400; 
+  font-size: 18px;
+  font-family: Inter, system-ui, bold, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.1;
+  -webkit-font-smoothing: antialiased;
+
+  max-width: 520px; /* här bryts texten - sänk för tidigare bryt */
+  margin: 16px auto 0; /* auto = centrerad */
+  text-align: center;
+  line-height: 1.5; /* luft mellan raderna som på bild 2 */
+  font-weight: 400;
+  color: rgb(226, 223, 223);
+  margin-top: -30px;
+}
+
+.under {
+  text-align: center;
+  font-weight: 300; 
+  color: #4c00e5;
+  font-size: 20px;
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.1;
+  color: #000000; /* Otter-blå, inte svart */
+  -webkit-font-smoothing: antialiased;
+}
+
+.spela {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  margin: 40px auto;
+  width: 550px;
+  height: 150px;
+  background: #a34242;
+  border: 3px solid #5b1b1b;
+  border-radius: 10px;
+  color: #4e0101;
+  font-size: 35px;
+  font-weight: 400;
+  text-align: center;
+  line-height: 50px; /* samma som height = texten i mitten på höjden */
+  cursor: pointer;
+
+  line-height: 1; /* viktigt */
+
+  transition: transform 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+  will-change: transform;
+  margin-top: -10px;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-weight: 700; /* gör den tjock */
+  font-size: 16px
+}
+
+.spela:hover {
+  transform: scale(1.02);
+}
+
+
+
+
+.wave-wrap{
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  padding: 60px 40px;
+  border-radius: 24px;
+
+  align-items: center; /* centrerar på höjden */
+  margin: 30px auto 0 auto;
+}
+.wave{
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 200px;
+
+  justify-content: center; /* centrerar pinnarna i vågen */
+  width: 100%;
+
+}
+.bar{
+  width: 4px;
+  min-width: 4px;
+  border-radius: 100px;
+}
+
+
+
+
+  
+
+body {
+  display: block; /* inte flex! */
+}
+
+
+  .cloud {
+    display: block;
+    margin: 18px auto;       /* centrerar horisontellt */
+    max-width: 280px;        /* behåll din önskade maxstorlek */
+    width: 80%;              /* blir responsiv på små skärmar */
+    height: auto;
+    animation: float 3s ease-in-out infinite;
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0px) scale(0.99); }
+    50% { transform: translateY(-12px) scale(1.01); }
+  }

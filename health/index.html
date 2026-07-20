@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Velum.se</title>
+</head>
+<body>
+    <div> 
+        <header class="topbar">
+            <div class="left"> 
+                <br>
+            <h2 class="logo">•Velum.se</h2>
+            
+
+            </div>
+            <div class="right">
+            
+            <button class="Menu-button">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <br>
+           
+            </div>
+            
+            
+
+        </header>
+        
+       
+        
+            <h1 class="subtext">Hej, jag heter Velum health</h1>
+
+        
+<img src="doctor.png" class="cloud" alt="Velum AI">
+
+
+            
+
+
+
+<h1 class="info">
+    <span> 
+            Jag hjälper dig med att räkna ut antal kolhydrater per måltid, skicka in din första måltid! 
+    </span>
+        </h1>
+        </div>
+        <br>
+
+        <input class="spela">
+            
+    </input>
+        <br>
+        
+
+<div class="knappar">
+  <button class="om oss">Startsida</button>
+  <button class="Villkor">Profil</button>
+</div>
+
+        
+
+
+
+    </div>
+
+
+<script>
+//för ljudvågorna
+const wave = document.getElementById('wave');
+const COUNT = 50; //längd på ljudvågorna
+const bars = [];
+
+
+for(let i=0;i<COUNT;i++){
+  const b=document.createElement('div');
+  b.className='bar';
+  b.style.background='#3B82FF'; 
+  wave.appendChild(b);
+  bars.push(b);
+}
+
+let time=0;
+(function animate(){
+  time+=0.01; // hastighet för ljudvågorna
+  bars.forEach((bar,i)=>{
+    const x=i/COUNT;
+    let env=0;
+    env+=Math.exp(-((x-0.20)**2)/0.018)*0.9;
+    env+=Math.exp(-((x-0.50)**2)/0.012)*1.0;
+    env+=Math.exp(-((x-0.78)**2)/0.02)*0.75;
+    env*=Math.sin(Math.PI*x);
+    const w1=Math.sin(x*12+time*1.8)*0.25+0.75;
+    bar.style.height=(4+env*100*w1)+'px';
+  });
+  requestAnimationFrame(animate);
+})();
+</script>
+</body>
+</html>
